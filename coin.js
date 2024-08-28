@@ -277,153 +277,191 @@ const coin = [
   {
     id: 56,
     name: 'TrustVault',
+    image: 'trustVault.png'
   },
   {
     id: 57,
     name: 'Atomic',
+    image: ''
   },
   {
     id: 58,
     name: 'Coin98',
+    image: 'coin98.png'
   },
   {
     id: 59,
     name: 'Tron',
+    image: 'tron logo.png'
   },
   {
     id: 60,
     name: 'Alice',
+    image: 'alice.png'
   },
   {
     id: 61,
     name: 'AlphaWallet',
+    image: ''
   },
   {
     id: 62,
     name: `D'CENT`,
+    image: 'dcent.png'
   },
   {
     id: 63,
     name: 'Zelcore',
+    image: 'zelcore.png'
   },
   {
     id: 64,
     name: 'Nash',
+    image: 'nash.jpeg'
   },
   {
     id: 65,
     name: 'Coinmoni',
+    image: 'coinmoni.png'
   },
   {
     id: 66,
     name: 'GridPlus',
+    image: ''
   },
   {
     id: 67,
     name: 'CYBAVO',
+    image: 'cybavo.png'
   },
   {
     id: 68,
     name: 'Tokenary',
+    image: 'tokenary.jpg'
   },
   {
     id: 69,
     name: 'Torus',
+    image: ''
   },
   {
     id: 70,
     name: 'Spatium',
+    image: 'spatium.png'
   },
   {
     id: 71,
     name: 'SafePal',
+    image: 'safepal.png'
   },
   {
     id: 72,
     name: 'Infinito',
+    image: 'infinito.png'
   },
   {
     id: 73,
     name: 'Wallet.io',
+    image: 'walletio.png'
   },
   {
     id: 74,
     name: 'Ownbit',
+    image: 'ownbit.png'
   },
   {
     id: 75,
     name: 'EasyPocket',
+    image: 'easypocket.jpg'
   },
   {
     id: 76,
     name: 'Bridge Wallet',
+    image: 'bridge wallet.png'
   },
   {
     id: 77,
     name: 'Spark Point',
+    image: 'sparkpoint.png'
   },
   {
     id: 78,
     name: 'ViaWallet',
+    image: 'viawallet.png'
   },
   {
     id: 79,
     name: 'BitKip',
+    image: 'Bitkeep.png'
   },
   {
     id: 80,
     name: 'Vision',
+    image: 'vision.jpeg'
   },
   {
     id: 81,
     name: 'PEAKDEFI',
+    image: 'peakdefi.png'
   },
   {
     id: 82,
     name: 'Unstoppable',
+    image: 'unstoppable.png'
   },
   {
     id: 83,
     name: 'HaloDEFI',
+    image: ''
   },
   {
     id: 84,
     name: 'Dok Wallet',
+    image: 'dok wallet.png'
   },
   {
     id: 85,
     name: 'Midas',
+    image: 'midas.png'
   },
   {
     id: 86,
     name: 'Ellipal',
+    image: ''
   },
   {
     id: 87,
     name: 'KEYRING PRO',
+    image: 'KEYRING-PRO.png'
   },
   {
     id: 88,
     name: 'Aktionariat',
+    image: 'aktionariat.png'
   },
   {
     id: 89,
     name: 'Talken',
+    image: 'talken.png'
   },
   {
     id: 90,
     name: 'Flare',
+    image: 'flare.png'
   },
   {
     id: 91,
     name: 'KeyberSwap',
+    image: 'kyberswap.jpeg'
   },
   {
     id: 92,
     name: 'Paytube',
+    image: 'paytube.png'
   },
   {
     id: 93,
     name: 'Linen',
+    image: 'linen.png'
   },
 ];
